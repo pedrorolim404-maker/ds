@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="form-recruta">
+
+    <div>
+        <label>Nome de Codigo</label>
+        <input type="text" id="input-nome">
+
+        <p id="error-nome" class="hidden error-text"> Nome Vazio.</p>
+    </div>
+
+    <div>
+        <label> Codigo de Acesso</label>
+        <input type="password" id="input-codigo"> 
+        <p id="erro-codigo" class="hidden error-text"> Min. 6 caracteres</p>
+    </div>
+
+    <button type="submit"> Autorizar Acesso </button>
+
+    <div id="msg-sucesso" class="hidden success-box"> 
+        Acesso Concedido, Agente!
+
+    </div>
+
+    </form>
+    <script src="aula11.js"></script>
+
+</body>
+</html>
